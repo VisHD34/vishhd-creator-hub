@@ -1,33 +1,13 @@
 {
-  "updatedAt": "2026-12-02T17:32:25Z",
+  "updatedAt": "2026-12-03T19:37:22Z",
   "period": "last_7_days",
   "clips": [
-    {
-      "id": "TangibleFamousRadicchioPJSalt-0XxDhly9Ff0CUjzF",
-      "title": "God of War Ragnarök: Action, Boss Fights, and Story",
-      "url": "https://www.twitch.tv/vishd/clip/TangibleFamousRadicchioPJSalt-0XxDhly9Ff0CUjzF",
-      "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/678d46e2-e192-4a46-9b60-8cfd10f5f843/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "views": 4,
-      "creator": "VisHD",
-      "game": null,
-      "createdAt": "2026-11-26T23:00:13Z"
-    },
-    {
-      "id": "GoodSpikyManateeKappaPride-i3C-C6xGAbAJ8GEy",
-      "title": "South Park: The Stick of Truth | Cartman Chaos & RPG Mayhem",
-      "url": "https://www.twitch.tv/vishd/clip/GoodSpikyManateeKappaPride-i3C-C6xGAbAJ8GEy",
-      "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/76e1942b-936c-412f-9189-341ea298ab37/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "views": 4,
-      "creator": "VisHD",
-      "game": null,
-      "createdAt": "2026-11-27T23:17:14Z"
-    },
     {
       "id": "ArtsyRelatedHerdWutFace-wABQRs03pF_z2gM6",
       "title": "South Park: The Stick of Truth | Cartman Chaos & RPG Mayhem",
       "url": "https://www.twitch.tv/vishd/clip/ArtsyRelatedHerdWutFace-wABQRs03pF_z2gM6",
       "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/142a3fee-0657-40b6-8ba8-0ae54c1f314d/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "views": 4,
+      "views": 6,
       "creator": "VisHD",
       "game": null,
       "createdAt": "2026-11-27T21:42:14Z"
@@ -37,10 +17,30 @@
       "title": "South Park: The Stick of Truth | Cartman Chaos & RPG Mayhem",
       "url": "https://www.twitch.tv/vishd/clip/ResilientTalentedFloofPeanutButterJellyTime-FxQF8zf6Jbk4SQpi",
       "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/bfc2302a-caf9-4f18-b283-a0651e5a82a1/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "views": 4,
+      "views": 6,
       "creator": "VisHD",
       "game": null,
       "createdAt": "2026-11-27T21:23:28Z"
+    },
+    {
+      "id": "GoodSpikyManateeKappaPride-i3C-C6xGAbAJ8GEy",
+      "title": "South Park: The Stick of Truth | Cartman Chaos & RPG Mayhem",
+      "url": "https://www.twitch.tv/vishd/clip/GoodSpikyManateeKappaPride-i3C-C6xGAbAJ8GEy",
+      "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/76e1942b-936c-412f-9189-341ea298ab37/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "views": 6,
+      "creator": "VisHD",
+      "game": null,
+      "createdAt": "2026-11-27T23:17:14Z"
+    },
+    {
+      "id": "TangibleFamousRadicchioPJSalt-0XxDhly9Ff0CUjzF",
+      "title": "God of War Ragnarök: Action, Boss Fights, and Story",
+      "url": "https://www.twitch.tv/vishd/clip/TangibleFamousRadicchioPJSalt-0XxDhly9Ff0CUjzF",
+      "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/678d46e2-e192-4a46-9b60-8cfd10f5f843/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "views": 4,
+      "creator": "VisHD",
+      "game": null,
+      "createdAt": "2026-11-26T23:00:13Z"
     },
     {
       "id": "GrossAmusedNarwhalSmoocherZ-zx4gtnj8gdbdasVK",
