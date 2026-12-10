@@ -1,17 +1,7 @@
 {
-  "updatedAt": "2026-12-10T05:46:57Z",
+  "updatedAt": "2026-12-10T22:59:52Z",
   "period": "last_7_days",
   "clips": [
-    {
-      "id": "BloodyRepleteOryxDoggo-FuOCEjhh5xFDbmbo",
-      "title": "God of War Ragnarök: Epic Combat and Mythic Boss Fights",
-      "url": "https://www.twitch.tv/vishd/clip/BloodyRepleteOryxDoggo-FuOCEjhh5xFDbmbo",
-      "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/b601d1e2-f112-4113-ac60-aa04d8fb17e2/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "views": 11,
-      "creator": "VisHD",
-      "game": null,
-      "createdAt": "2026-12-03T21:43:39Z"
-    },
     {
       "id": "TentativeFriendlyCobraChocolateRain-f9AgJnqyMNSIqbw6",
       "title": "Atreus in ASSgard time to discipline that boy/ God of War Ragnarök",
@@ -21,16 +11,6 @@
       "creator": "VisHD",
       "game": null,
       "createdAt": "2026-12-06T21:50:50Z"
-    },
-    {
-      "id": "EnjoyableGorgeousLampFrankerZ-Rni151rubgVmo1Nz",
-      "title": "God of War Ragnarök: Epic Combat and Mythic Boss Fights",
-      "url": "https://www.twitch.tv/vishd/clip/EnjoyableGorgeousLampFrankerZ-Rni151rubgVmo1Nz",
-      "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/5d8aec20-d70b-4599-9efb-565b6bc8536e/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "views": 4,
-      "creator": "VisHD",
-      "game": null,
-      "createdAt": "2026-12-03T22:08:41Z"
     },
     {
       "id": "DelightfulEagerMetalSquadGoals-xFYDypJMHDQR1qHa",
@@ -43,16 +23,6 @@
       "createdAt": "2026-12-09T00:21:57Z"
     },
     {
-      "id": "WrongTolerantRamenPeteZarollTie-xVXAL4iOYJagw3za",
-      "title": "Asstreus still is Assgard , search continues / God of War Ragnarok",
-      "url": "https://www.twitch.tv/vishd/clip/WrongTolerantRamenPeteZarollTie-xVXAL4iOYJagw3za",
-      "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/04422b1c-9919-4fb2-81a9-8f0f2c83941e/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "views": 2,
-      "creator": "VisHD",
-      "game": null,
-      "createdAt": "2026-12-08T21:53:55Z"
-    },
-    {
       "id": "NimbleMistyWatercressFunRun-03HlZHSb6FvTYE0k",
       "title": "Asstreus still is Assgard , search continues / God of War Ragnarok",
       "url": "https://www.twitch.tv/vishd/clip/NimbleMistyWatercressFunRun-03HlZHSb6FvTYE0k",
@@ -61,6 +31,16 @@
       "creator": "VisHD",
       "game": null,
       "createdAt": "2026-12-08T23:19:11Z"
+    },
+    {
+      "id": "WrongTolerantRamenPeteZarollTie-xVXAL4iOYJagw3za",
+      "title": "Asstreus still is Assgard , search continues / God of War Ragnarok",
+      "url": "https://www.twitch.tv/vishd/clip/WrongTolerantRamenPeteZarollTie-xVXAL4iOYJagw3za",
+      "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/04422b1c-9919-4fb2-81a9-8f0f2c83941e/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "views": 2,
+      "creator": "VisHD",
+      "game": null,
+      "createdAt": "2026-12-08T21:53:55Z"
     }
   ]
 }
