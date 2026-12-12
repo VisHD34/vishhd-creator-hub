@@ -1,5 +1,10 @@
 {
-  "updatedAt": "2026-12-12T05:56:34Z",
-  "live": false,
-  "stream": null
+  "updatedAt": "2026-12-12T22:24:20Z",
+  "live": true,
+  "stream": {
+    "title": "Asstreus Brought Home a Wolf. It’s From Another Dimension. Of Course It Is| God of War Ragnarök",
+    "game": "God of War Ragnarök",
+    "viewerCount": 1,
+    "startedAt": "2026-12-12T21:00:41Z"
+  }
 }

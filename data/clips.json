@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T05:56:34Z",
+  "updatedAt": "2026-12-12T22:24:20Z",
   "period": "last_7_days",
   "clips": [
     {
@@ -11,6 +11,26 @@
       "creator": "VisHD",
       "game": null,
       "createdAt": "2026-12-06T21:50:50Z"
+    },
+    {
+      "id": "WrongTolerantRamenPeteZarollTie-xVXAL4iOYJagw3za",
+      "title": "Asstreus still is Assgard , search continues / God of War Ragnarok",
+      "url": "https://www.twitch.tv/vishd/clip/WrongTolerantRamenPeteZarollTie-xVXAL4iOYJagw3za",
+      "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/04422b1c-9919-4fb2-81a9-8f0f2c83941e/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "views": 4,
+      "creator": "VisHD",
+      "game": null,
+      "createdAt": "2026-12-08T21:53:55Z"
+    },
+    {
+      "id": "DignifiedFastSpaghettiRalpherZ-d5UgECCKTiEfuBpw",
+      "title": "Main Quest? Nah, Daddy Kratos Has Peasants to Help & Dwarves to Annoy | God of War Ragnarök",
+      "url": "https://www.twitch.tv/vishd/clip/DignifiedFastSpaghettiRalpherZ-d5UgECCKTiEfuBpw",
+      "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/f7bb670b-089c-47b6-b42f-058ff43d10a3/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "views": 3,
+      "creator": "VisHD",
+      "game": null,
+      "createdAt": "2026-12-11T00:01:55Z"
     },
     {
       "id": "NimbleMistyWatercressFunRun-03HlZHSb6FvTYE0k",
@@ -31,26 +51,6 @@
       "creator": "VisHD",
       "game": null,
       "createdAt": "2026-12-09T00:21:57Z"
-    },
-    {
-      "id": "WrongTolerantRamenPeteZarollTie-xVXAL4iOYJagw3za",
-      "title": "Asstreus still is Assgard , search continues / God of War Ragnarok",
-      "url": "https://www.twitch.tv/vishd/clip/WrongTolerantRamenPeteZarollTie-xVXAL4iOYJagw3za",
-      "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/04422b1c-9919-4fb2-81a9-8f0f2c83941e/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "views": 2,
-      "creator": "VisHD",
-      "game": null,
-      "createdAt": "2026-12-08T21:53:55Z"
-    },
-    {
-      "id": "DignifiedFastSpaghettiRalpherZ-d5UgECCKTiEfuBpw",
-      "title": "Main Quest? Nah, Daddy Kratos Has Peasants to Help & Dwarves to Annoy | God of War Ragnarök",
-      "url": "https://www.twitch.tv/vishd/clip/DignifiedFastSpaghettiRalpherZ-d5UgECCKTiEfuBpw",
-      "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/f7bb670b-089c-47b6-b42f-058ff43d10a3/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "views": 1,
-      "creator": "VisHD",
-      "game": null,
-      "createdAt": "2026-12-11T00:01:55Z"
     }
   ]
 }
