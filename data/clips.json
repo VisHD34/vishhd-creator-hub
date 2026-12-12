@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T12:06:18Z",
+  "updatedAt": "2026-12-12T05:56:34Z",
   "period": "last_7_days",
   "clips": [
     {
@@ -13,16 +13,6 @@
       "createdAt": "2026-12-06T21:50:50Z"
     },
     {
-      "id": "DelightfulEagerMetalSquadGoals-xFYDypJMHDQR1qHa",
-      "title": "Asstreus still is Assgard , search continues / God of War Ragnarok",
-      "url": "https://www.twitch.tv/vishd/clip/DelightfulEagerMetalSquadGoals-xFYDypJMHDQR1qHa",
-      "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a252066f-e0b4-4c76-835a-c5ec89356193/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "views": 2,
-      "creator": "VisHD",
-      "game": null,
-      "createdAt": "2026-12-09T00:21:57Z"
-    },
-    {
       "id": "NimbleMistyWatercressFunRun-03HlZHSb6FvTYE0k",
       "title": "Asstreus still is Assgard , search continues / God of War Ragnarok",
       "url": "https://www.twitch.tv/vishd/clip/NimbleMistyWatercressFunRun-03HlZHSb6FvTYE0k",
@@ -31,6 +21,16 @@
       "creator": "VisHD",
       "game": null,
       "createdAt": "2026-12-08T23:19:11Z"
+    },
+    {
+      "id": "DelightfulEagerMetalSquadGoals-xFYDypJMHDQR1qHa",
+      "title": "Asstreus still is Assgard , search continues / God of War Ragnarok",
+      "url": "https://www.twitch.tv/vishd/clip/DelightfulEagerMetalSquadGoals-xFYDypJMHDQR1qHa",
+      "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a252066f-e0b4-4c76-835a-c5ec89356193/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "views": 2,
+      "creator": "VisHD",
+      "game": null,
+      "createdAt": "2026-12-09T00:21:57Z"
     },
     {
       "id": "WrongTolerantRamenPeteZarollTie-xVXAL4iOYJagw3za",
