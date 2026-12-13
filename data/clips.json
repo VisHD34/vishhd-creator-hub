@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T22:24:20Z",
+  "updatedAt": "2026-12-13T10:01:58Z",
   "period": "last_7_days",
   "clips": [
     {
@@ -27,20 +27,20 @@
       "title": "Main Quest? Nah, Daddy Kratos Has Peasants to Help & Dwarves to Annoy | God of War Ragnarök",
       "url": "https://www.twitch.tv/vishd/clip/DignifiedFastSpaghettiRalpherZ-d5UgECCKTiEfuBpw",
       "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/f7bb670b-089c-47b6-b42f-058ff43d10a3/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "views": 3,
+      "views": 4,
       "creator": "VisHD",
       "game": null,
       "createdAt": "2026-12-11T00:01:55Z"
     },
     {
-      "id": "NimbleMistyWatercressFunRun-03HlZHSb6FvTYE0k",
-      "title": "Asstreus still is Assgard , search continues / God of War Ragnarok",
-      "url": "https://www.twitch.tv/vishd/clip/NimbleMistyWatercressFunRun-03HlZHSb6FvTYE0k",
-      "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/8b9610f6-171b-46c9-9bd4-ada45f889e2c/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "id": "PowerfulFurtivePeppermintRaccAttack-8-ICpUJRPz_KrvTW",
+      "title": "Asstreus Brought Home a Wolf. It’s From Another Dimension. Of Course It Is| God of War Ragnarök",
+      "url": "https://www.twitch.tv/vishd/clip/PowerfulFurtivePeppermintRaccAttack-8-ICpUJRPz_KrvTW",
+      "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/7a7c442a-510a-4a3c-b791-120f57eea365/landscape/thumb/thumb-0000000000-480x272.jpg",
       "views": 2,
       "creator": "VisHD",
       "game": null,
-      "createdAt": "2026-12-08T23:19:11Z"
+      "createdAt": "2026-12-12T22:54:19Z"
     },
     {
       "id": "DelightfulEagerMetalSquadGoals-xFYDypJMHDQR1qHa",
@@ -51,6 +51,16 @@
       "creator": "VisHD",
       "game": null,
       "createdAt": "2026-12-09T00:21:57Z"
+    },
+    {
+      "id": "NimbleMistyWatercressFunRun-03HlZHSb6FvTYE0k",
+      "title": "Asstreus still is Assgard , search continues / God of War Ragnarok",
+      "url": "https://www.twitch.tv/vishd/clip/NimbleMistyWatercressFunRun-03HlZHSb6FvTYE0k",
+      "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/8b9610f6-171b-46c9-9bd4-ada45f889e2c/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "views": 2,
+      "creator": "VisHD",
+      "game": null,
+      "createdAt": "2026-12-08T23:19:11Z"
     }
   ]
 }
