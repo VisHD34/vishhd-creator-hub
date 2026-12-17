@@ -1,5 +1,10 @@
 {
-  "updatedAt": "2026-12-16T18:03:41Z",
-  "live": false,
-  "stream": null
+  "updatedAt": "2026-12-17T00:16:37Z",
+  "live": true,
+  "stream": {
+    "title": "Dying Light 2: I  DAY 1: Apparently Parkour Is a Survival Skill Now",
+    "game": "Dying Light 2: Stay Human",
+    "viewerCount": 3,
+    "startedAt": "2026-12-16T21:07:10Z"
+  }
 }
