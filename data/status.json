@@ -1,5 +1,10 @@
 {
-  "updatedAt": "2026-12-20T18:32:51Z",
-  "live": false,
-  "stream": null
+  "updatedAt": "2026-12-20T22:31:11Z",
+  "live": true,
+  "stream": {
+    "title": "Path of Exile 2 | Druid School: 0% Nature, 100% Questionable Magic",
+    "game": "Path of Exile 2",
+    "viewerCount": 1,
+    "startedAt": "2026-12-20T20:59:19Z"
+  }
 }
