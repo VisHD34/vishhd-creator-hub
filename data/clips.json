@@ -1,17 +1,7 @@
 {
-  "updatedAt": "2026-12-20T22:31:11Z",
+  "updatedAt": "2026-12-21T02:17:28Z",
   "period": "last_7_days",
   "clips": [
-    {
-      "id": "RudeLivelyLionGivePLZ-FW-eN5hwvfVK6ICM",
-      "title": "Asstreus Goes Back to Assgard—What Could Possibly Go Wrong? | God of War Ragnarök",
-      "url": "https://www.twitch.tv/vishd/clip/RudeLivelyLionGivePLZ-FW-eN5hwvfVK6ICM",
-      "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/f108391b-5e6f-45ed-a03e-b83e36bd56f7/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "views": 5,
-      "creator": "VisHD",
-      "game": null,
-      "createdAt": "2026-12-14T23:18:13Z"
-    },
     {
       "id": "DependableColdAardvarkMrDestructoid-s58cRzStLb-_O0VP",
       "title": "Dying Light 2: I  DAY 1: Apparently Parkour Is a Survival Skill Now",
@@ -21,6 +11,16 @@
       "creator": "VisHD",
       "game": null,
       "createdAt": "2026-12-16T23:21:39Z"
+    },
+    {
+      "id": "RudeLivelyLionGivePLZ-FW-eN5hwvfVK6ICM",
+      "title": "Asstreus Goes Back to Assgard—What Could Possibly Go Wrong? | God of War Ragnarök",
+      "url": "https://www.twitch.tv/vishd/clip/RudeLivelyLionGivePLZ-FW-eN5hwvfVK6ICM",
+      "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/f108391b-5e6f-45ed-a03e-b83e36bd56f7/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "views": 5,
+      "creator": "VisHD",
+      "game": null,
+      "createdAt": "2026-12-14T23:18:13Z"
     }
   ]
 }
