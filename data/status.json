@@ -1,5 +1,10 @@
 {
-  "updatedAt": "2026-12-22T17:59:44Z",
-  "live": false,
-  "stream": null
+  "updatedAt": "2026-12-22T23:14:52Z",
+  "live": true,
+  "stream": {
+    "title": "Last Epoch | Paladin School: 0% Mercy, 100% Holy Laser",
+    "game": "Last Epoch",
+    "viewerCount": 1,
+    "startedAt": "2026-12-22T21:04:41Z"
+  }
 }
